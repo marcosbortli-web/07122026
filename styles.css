@@ -1,0 +1,90 @@
+/* 1. Layout Responsivo (Mobile-First e Container Centralizado) */
+body {
+  background-color: hwb(124 47% 41%);
+  padding: 16px;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 540px;
+  margin: 0 auto;
+  background: hsl(0, 13%, 95%);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* 3. Destaque para campo ativo */
+#input:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.25rem #d6c2f033;
+}
+
+/* 2. Efeitos hover em botões */
+.btn {
+  transition: transform 0.15s ease, filter 0.2s ease;
+}
+
+.btn:hover {
+  filter: brightness(0.92);
+  transform: translateY(-1px);
+}
+
+/* 2 e 3. Lista, cores diferenciadas, texto riscado e animações */
+#lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#lista li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  border-left: 5px solid #f59e0b; /* Pendente: âmbar */
+  background-color: #fffbeb;
+  animation: entrar 0.25s ease;
+  transition: opacity 0.25s ease, transform 0.25s ease, background-color 0.2s ease;
+}
+
+#lista li span {
+  flex: 1;
+  word-break: break-word;
+}
+
+/* Tarefa concluída */
+#lista li.concluida {
+  border-left-color: #10b981; /* Concluída: verde */
+  background-color: #ecfdf5;
+}
+
+#lista li.concluida span {
+  text-decoration: line-through;
+  color: #6c757d;
+}
+
+/* Animações de adicionar e remover */
+@keyframes entrar {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#lista li.saindo {
+  opacity: 0;
+  transform: translateX(20px);
+}
+
+@media (min-width: 600px) {
+  body {
+    padding: 40px 16px;
+  }
+}

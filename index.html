@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desenvolvimento Atividade 06 data 03/12/2026</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="app-container">
+    <header class="mb-4">
+      <h5 class="fw-bold mb-2">Listagem ordenada</h5>
+      <ul class="list-group">
+        <li class="list-group-item">
+          <input class="form-check-input me-1" type="checkbox" value="" id="firstCheckbox">
+          <label class="form-check-label" for="firstCheckbox">Atividade Ordem 01</label>
+        </li>
+        <li class="list-group-item">
+          <input class="form-check-input me-1" type="checkbox" value="" id="secondCheckbox">
+          <label class="form-check-label" for="secondCheckbox">Atividade Ordem 02</label>
+        </li>
+        <li class="list-group-item">
+          <input class="form-check-input me-1" type="checkbox" value="" id="thirdCheckbox">
+          <label class="form-check-label" for="thirdCheckbox">Atividade Ordem 03</label>
+        </li>
+      </ul>
+    </header>
+
+    <hr>
+
+    <div class="input-group mb-3">
+      <input type="text" id="input" class="form-control" placeholder="Nova tarefa">
+      <button class="btn btn-primary" onclick="add()">Adicionar</button>
+    </div>
+
+    <div class="btn-group w-100 mb-3" role="group">
+      <button class="btn btn-outline-secondary" onclick="filtrar('todas')">Todas</button>
+      <button class="btn btn-outline-secondary" onclick="filtrar('pendentes')">Pendentes</button>
+      <button class="btn btn-outline-secondary" onclick="filtrar('concluidas')">Concluídas</button>
+    </div>
+
+    <ul id="lista"></ul>
+
+    <footer class="mt-3 pt-2 border-top text-center text-muted">
+      <p id="contador" class="mb-0">Total: 0 | Pendentes: 0</p>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
