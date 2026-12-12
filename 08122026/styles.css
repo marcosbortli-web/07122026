@@ -1,3 +1,6 @@
+@import url(styles/base/variables.css);
+
+
 .container {
     display: flex;
     margin: 50px;
@@ -8,6 +11,12 @@
 
 .divInterna {
     width: 500px;
-    background-color: aquamarine;
-
+    background-color: var(--cor-primaria);
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+    
 }
